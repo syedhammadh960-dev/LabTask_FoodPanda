@@ -1,3 +1,14 @@
 <resources>
-    <string name="app_name">LabTask8</string>
+    <string name="app_name">Food Panda</string>
+    <string name="username">Username</string>
+    <string name="PlaceHolderpass">Enter your Password</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="placeHolder_repass">Re-enter Password</string>
+    <string name="reenter_password">Confirm Password</string>
+    <string name="login_label">Don\'t have any account?</string>
+    <string name="sign_up">Sign up</string>
+    <string name="signup_label">Already have an account?</string>
+    <string name="login">Login</string>
 </resources>

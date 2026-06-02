@@ -2,4 +2,6 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="bg_screen">#f70083</color>
+    <color name="clear">#f30020</color>
 </resources>
